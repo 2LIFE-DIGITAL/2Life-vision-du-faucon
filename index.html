@@ -1,1 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>2LIFE | Vision du Faucon</title>
 
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080808;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  border-bottom: 1px solid #292929;
+}
+
+.logo {
+  color: #d6ad55;
+  font-size: 27px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 13px;
+}
+
+nav a:hover {
+  color: #d6ad55;
+}
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 50px 20px;
+  background: radial-gradient(circle, #292015 0%, #080808 65%);
+}
+
+.hero .tag {
+  color: #d6ad55;
+  letter-spacing: 5px;
+  font-size: 13px;
+}
+
+.hero h1 {
+  font-size: clamp(65px, 15vw, 120px);
+  letter-spacing: 8px;
+  margin: 15px 0;
+}
+
+.hero h2 {
+  color: #d6ad55;
+  font-size: 20px;
+  letter-spacing: 4px;
+}
+
+.hero p {
+  max-width: 550px;
+  color: #bbb;
+  margin: 20px auto 30px;
+}
+
+.button {
+  display: inline-block;
+  padding: 13px 28px;
+  background: #d6ad55;
+  color: #080808;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 3px;
+}
+
+section {
+  padding: 80px 9%;
+  text-align: center;
+}
+
+.section-title {
+  color: #d6ad55;
+  font-size: 30px;
+  margin-bottom: 25px;
+  letter-spacing: 3px;
+}
+
+.about p {
+  max-width: 700px;
+  margin: auto;
+  color: #ccc;
+  font-size: 17px;
+}
+
+.gold {
+  color: #d6ad55;
+}
+
+.card {
+  background: #151515;
+  border: 1px solid #30291c;
+  padding: 30px;
+  margin: 15px auto;
+  max-width: 600px;
+  border-radius: 5px;
+}
+
+.card h3 {
+  color: #d6ad55;
+  margin-bottom: 12px;
+}
+
+.tracklist {
+  list-style: none;
+  max-width: 450px;
+  margin: auto;
+  text-align: left;
+}
+
+.tracklist li {
+  padding: 13px;
+  border-bottom: 1px solid #333;
+}
+
+.code-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+.code-item {
+  background: #151515;
+  padding: 20px;
+  border: 1px solid #30291c;
+  color: #ddd;
+}
+
+.code-item span {
+  display: block;
+  color: #d6ad55;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+footer {
+  padding: 35px 15px;
+  text-align: center;
+  border-top: 1px solid #292929;
+  color: #888;
+  font-size: 13px;
+}
+
+footer strong {
+  color: #d6ad55;
+}
+
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 0 7px;
+  }
+
+  section {
+    padding: 60px 7%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">2LIFE.</div>
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#artiste">Artiste</a>
+    <a href="#musique">Musique</a>
+    <a href="#code">CODE 777</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="accueil">
+  <div class="tag">SENEGAL 🇸🇳 • RAP • VISION</div>
+  <h1>2LIFE</h1>
+  <h2>VISION DU FAUCON</h2>
+  <p>
+    Think beyond limits. Believe in yourself.
+    One step at a time.
+  </p>
+  <a href="#artiste" class="button">DÉCOUVRIR MON UNIVERS</a>
+</section>
+
+<section class="about" id="artiste">
+  <h2 class="section-title">QUI EST 2LIFE ?</h2>
+  <p>
+    2LIFE est un jeune rappeur sénégalais animé par
+    la vision, la détermination et la volonté de laisser
+    une empreinte dans le monde de la musique.
+    <br><br>
+    À travers ses paroles, il explore la vie, la vérité,
+    les épreuves, la spiritualité, l'amour et la réussite.
+    <br><br>
+    <strong class="gold">Bakh. Yalla. Bonn.</strong>
+    <br>
+    Une identité. Une philosophie. Une vision.
+  </p>
+</section>
+
+<section id="musique">
+  <h2 class="section-title">UNIVERS MUSICAL</h2>
+
+  <div class="card">
+    <h3>EP — POURQUOI</h3>
+    <p>Un projet musical entre émotions, réflexions et réalité.</p>
+    <br>
+    <ul class="tracklist">
+      <li>01 — Intro (2LIFE)</li>
+      <li>02 — SI YALLA</li>
+      <li>03 — KHEL AVANT KHOL</li>
+      <li>04 — BLA-BLA</li>
+      <li>05 — BANDIT KHEL</li>
+      <li>06 — Outro (POURQUOI)</li>
+    </ul>
+    <br>
+    <p class="gold">BIENTÔT DISPONIBLE</p>
+  </div>
+</section>
+
+<section id="code">
+  <h2 class="section-title">CODE 777</h2>
+  <p>Ouvre les yeux. Éveille ton esprit. Comprends le monde.</p>
+
+  <div class="code-grid">
+    <div class="code-item"><span>01</span>Esprit humain</div>
+    <div class="code-item"><span>02</span>Argent et pouvoir</div>
+    <div class="code-item"><span>03</span>Amour et trahison</div>
+    <div class="code-item"><span>04</span>Réalités du monde</div>
+    <div class="code-item"><span>05</span>Temps et mort</div>
+    <div class="code-item"><span>06</span>Dieu et spiritualité</div>
+    <div class="code-item"><span>07</span>Destin et réussite</div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">BAKH. YALLA. BONN.</h2>
+  <div class="card">
+    <h3>VISION DU FAUCON 🦅</h3>
+    <p>
+      Regarde loin. Pense grand. Reste fidèle à ta vision.
+      <br><br>
+      Le monde qui a construit l'homme,
+      c'est l'homme qui a construit le monde.
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <strong>2LIFE</strong> — VISION DU FAUCON<br>
+  Senegal 🇸🇳<br><br>
+  © 2026 2LIFE. Tous droits réservés.
+  <br>
+  Bakh Yalla Bonn.
+</footer>
+
+</body>
+</html>
